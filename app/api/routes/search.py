@@ -24,7 +24,7 @@ KeywordParam = Annotated[
     description="Search universities, study programs, lecturers, and students in one request.",
 )
 def search_all(keyword: KeywordParam):
-    return as_json(api_client.get_with_keyword("pencarian/all", keyword))
+    return as_json(api_client.get_with_keyword("search/all", keyword))
 
 
 @router.get(
@@ -33,7 +33,7 @@ def search_all(keyword: KeywordParam):
     description="Search only universities (PT) matching the given keyword.",
 )
 def search_pt(keyword: KeywordParam):
-    return as_json(api_client.get_with_keyword("pencarian/pt", keyword))
+    return as_json(api_client.get_with_keyword("search/pt", keyword))
 
 
 @router.get(
@@ -42,7 +42,7 @@ def search_pt(keyword: KeywordParam):
     description="Search study program records (Prodi) by keyword.",
 )
 def search_prodi(keyword: KeywordParam):
-    return as_json(api_client.get_with_keyword("pencarian/prodi", keyword))
+    return as_json(api_client.get_with_keyword("search/prodi", keyword))
 
 
 @router.get(
@@ -51,7 +51,7 @@ def search_prodi(keyword: KeywordParam):
     description="Search lecturer records (Dosen) by keyword.",
 )
 def search_dosen(keyword: KeywordParam):
-    return as_json(api_client.get_with_keyword("pencarian/dosen", keyword))
+    return as_json(api_client.get_with_keyword("search/dosen", keyword))
 
 
 @router.get(
@@ -60,7 +60,7 @@ def search_dosen(keyword: KeywordParam):
     description="Search student records (Mahasiswa) by keyword.",
 )
 def search_mahasiswa(keyword: KeywordParam):
-    return as_json(api_client.get_with_keyword("pencarian/mhs", keyword))
+    return as_json(api_client.get_with_keyword("search/mhs", keyword))
 
 
 ENDPOINT_GROUP = {

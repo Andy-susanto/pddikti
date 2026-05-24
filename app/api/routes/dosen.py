@@ -51,7 +51,7 @@ def dosen_riwayat_mengajar(id_dosen: DosenIdParam):
     description="Return research portfolio entries for a lecturer.",
 )
 def dosen_portofolio_penelitian(id_dosen: DosenIdParam):
-    return as_json(api_client.get_with_keyword("dosen/portofolio/penelitian", id_dosen))
+    return as_json(api_client.get_with_keyword("dosen/penelitian", id_dosen))
 
 
 @router.get(
@@ -60,7 +60,7 @@ def dosen_portofolio_penelitian(id_dosen: DosenIdParam):
     description="Return community service portfolio entries for a lecturer.",
 )
 def dosen_portofolio_pengabdian(id_dosen: DosenIdParam):
-    return as_json(api_client.get_with_keyword("dosen/portofolio/pengabdian", id_dosen))
+    return as_json(api_client.get_with_keyword("dosen/pengabdian", id_dosen))
 
 
 @router.get(
@@ -69,7 +69,7 @@ def dosen_portofolio_pengabdian(id_dosen: DosenIdParam):
     description="Return published works and output portfolio entries for a lecturer.",
 )
 def dosen_portofolio_karya(id_dosen: DosenIdParam):
-    return as_json(api_client.get_with_keyword("dosen/portofolio/karya", id_dosen))
+    return as_json(api_client.get_with_keyword("dosen/karya", id_dosen))
 
 
 @router.get(
@@ -78,7 +78,7 @@ def dosen_portofolio_karya(id_dosen: DosenIdParam):
     description="Return patent portfolio entries for a lecturer.",
 )
 def dosen_portofolio_paten(id_dosen: DosenIdParam):
-    return as_json(api_client.get_with_keyword("dosen/portofolio/paten", id_dosen))
+    return as_json(api_client.get_with_keyword("dosen/paten", id_dosen))
 
 
 ENDPOINT_GROUP = {
